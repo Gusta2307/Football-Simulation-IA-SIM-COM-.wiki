@@ -2,3 +2,6 @@
 * Sheila Artiles Fagundo (@saf1409)
 * Grettel Hernandez Garbey (@grettelHdez)
 * Gustavo Despaigne Dita (@gusta2307)
+
+Dado un torneo de fútbol se quiere realizar una simulación para predecir los resultados del mismo, digase el ganador, además de los resultados de cada partido, los goleadores, los mejores asistentes, el mejor portero, el mejor once, etc; para ello tendremos en cuenta la puntación de cada jugador por partido dado por su rendimiento en el mismo. También quisieramos abordar la experiencia del entrenador y como rinde el equipo en distintas circunstancias con el once inicial y con el cambios durante el mismo en diferentes circunstancias, o sea, ganando, perdiendo o empatando. Referente a los árbitros, tendremos en cuenta su historial en relación con los equipos que se estan enfrentando además de la frecuencia con la que sacan tarjetas amarillas o rojas. 
+Contaremos con un lenguaje de programación donde se pueda definir el comportamiento de cada uno de los agentes (jugadores, árbitros, manager, etc) para que actuen por su cuenta, por tanto este lenguaje no permitirá, en ningún momento acciones como: mover un jugador a una posición, sino que cada agente programará su comportamiento teniendo en cuenta la reacción de los demás, pero sin tener acceso a sus "mentes". Esto se realiza con la idea de hacer la simulación lo más realista posible.
